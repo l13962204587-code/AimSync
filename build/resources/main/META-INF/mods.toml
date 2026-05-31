@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="forgeaimsync"
+version="1.0.0"
+displayName="ForgeAimSync"
+description='''
+Synchronizes head and body yaw when using Trident or loaded Crossbow.
+Pure client-side mod. All players need to install it for multiplayer sync.
+'''
+
+[[dependencies.forgeaimsync]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.forgeaimsync]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[mixins]]
+    config = "forgeaimsync.mixins.json"
